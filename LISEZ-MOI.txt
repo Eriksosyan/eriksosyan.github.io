@@ -1,0 +1,21 @@
+SITE ERIK SOSYAN — MODE D’EMPLOI
+
+1. Pour voir la maquette sur ton ordinateur, ouvre index.html dans ton navigateur.
+2. Les quatre projets et leurs dessins sont des exemples originaux de démonstration.
+   Remplace-les par tes projets avant publication.
+3. Dans projects.js, modifie les titres, descriptions et chemins des images.
+   Ajoute tes PNG, JPG, WebP ou SVG dans le dossier assets/.
+   Les formes possibles sont square, round et circle.
+   Le champ email en haut permet d’afficher ton lien de contact.
+   Complète aussi about et mentions avec tes propres informations.
+4. Pour publier avec GitHub Pages, crée un dépôt public nommé
+   eriksosyan.github.io sur GitHub si tu ne l’as pas déjà fait.
+5. Dans le dépôt, utilise Add file > Upload files. Ajoute le contenu de ce dossier
+   (index.html, style.css, projects.js, et le dossier assets) à la racine.
+   Clique sur Commit changes.
+6. Dans Settings > Pages, choisis Deploy from a branch, puis main et / (root).
+   Clique sur Save. Après la publication, visite https://eriksosyan.github.io/
+
+La maquette s’inspire des principes visuels demandés et utilise ses propres dessins.
+Pour modifier les fichiers .js, utilise un éditeur de texte en mode texte brut.
+Ne publie que des documents et images que tu as le droit de diffuser.
