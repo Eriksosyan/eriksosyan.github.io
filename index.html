@@ -5,35 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#ffffff">
 <title>Erik Sosyan — Projets</title>
-<link rel="stylesheet" href="style.css">
-<script defer src="projects.js"></script>
-<script defer src="site.js"></script>
+<link rel="stylesheet" href="style.css?v=20261229-0137">
+<script defer src="projects.js?v=20261229-0130"></script>
+<script defer src="site.js?v=20261229-0144"></script>
 </head>
-<body>
+<body class="welcome-pending">
+<div id="welcome-screen" class="welcome-screen">
+  <button id="welcome-enter" class="welcome-enter" type="button" autofocus>Erik Sosyan</button>
+</div>
 <header class="site-header">
   <a class="brand" href="#index">Erik Sosyan</a>
+  <nav id="desktop-menu" aria-label="Navigation principale"><a href="#projets">Projets</a><a href="#photographies">Photographies</a><a href="#croquis">Croquis</a><a href="#apropos">À propos</a></nav>
   <div class="header-line">
     <button id="menu-button" aria-expanded="false" aria-controls="menu">MENU <span aria-hidden="true">+</span></button>
-    <a id="contact-link" href="#apropos">Contact</a>
+    <div class="contact-block">
+      <a id="contact-link" href="mailto:sosyanerik14@yahoo.com">sosyanerik14@yahoo.com</a>
+      <a id="phone-link" href="tel:+33766543656">+33 7 66 54 36 56</a>
+    </div>
   </div>
   <nav id="menu" aria-label="Navigation principale" hidden>
-    <a href="#index">Index</a>
+    <a href="#projets">Projets</a>
+    <a href="#photographies">Photographies</a>
+    <a href="#croquis">Croquis</a>
     <a href="#apropos">À propos</a>
-    <a href="#mentions">Mentions</a>
   </nav>
 </header>
 <main id="main">
-  <section id="index-view" aria-label="Index des projets">
+  <section id="index-view" aria-label="Galerie des projets">
     <h1 class="sr-only">Projets d’architecture</h1>
     <div id="gallery" class="gallery"></div>
-    <div class="gallery-tools">
-      <span>Index / Projets</span>
-      <button id="motion" type="button">Pause animation</button>
-    </div>
-    <div id="project-list" class="project-list" aria-label="Liste des projets"></div>
-  </section>
+</section>
   <section id="content-view" class="content-view" hidden tabindex="-1"></section>
 </main>
-<footer><span>© <span id="year"></span> Erik Sosyan</span><a href="#mentions">Mentions</a></footer>
+<footer><span>© <span id="year"></span> Erik Sosyan</span></footer>
 </body>
 </html>

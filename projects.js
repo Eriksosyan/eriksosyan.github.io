@@ -1,28 +1,106 @@
 // Modifie ce fichier pour ajouter tes projets. Les images sont dans le dossier assets/.
 const SITE = {
-  email: "", // Ajoute ton adresse si tu souhaites afficher un lien de contact.
-  about: "Erik Sosyan — espace de présentation de projets d’architecture, de dessins et de recherches graphiques.",
-  mentions: "Ce site présente une sélection de projets d’architecture. Les visuels de démonstration sont des illustrations originales de la maquette. Complète cette page avec les informations adaptées à ton site avant publication.",
+  email: "sosyanerik14@yahoo.com",
   projects: [
-    { id: "pavillon", title: "Pavillon", type: "Étude architecturale", description: "Étude de volume et de structure. Projet de démonstration à remplacer par ton travail.", images: [
-      { src: "assets/pavillon.svg", label: "Axonométrie", shape: "round" },
-      { src: "assets/coupe.svg", label: "Élévation", shape: "square" },
-      { src: "assets/plan.svg", label: "Plan", shape: "circle" }
+    { id: "tissage", title: "Tissage", type: "Projet d’architecture", description: "Ce projet est inspiré par la matière, et par conséquent, par ses qualités intrinsèques. L'objectif premier des maquettes exploratoires était de découvrir ces qualités, les appréhender, les manipuler et créer une spatialité et une ambiance.\n\nNos choix se sont portés sur l'argile pour sa modularité et sa tendresse, le plâtre pour sa solidité et sa dextérité et enfin le papier, pour sa fragilité et l'aisance à réaliser des formes variées, dans les courbes principalement. Les formes ont été intuitives et directement menées vers les arrondis, courbes et creux. Pour le papier, nous avons décidé de le tresser, pour complexifier son maillage interne et accroître par conséquent ses propriétés physiques et sa résistance aux contraintes. Après réflexion, nous décidons de continuer à travailler le papier car il nous semblait être le matériau le plus pertinent et intéressant pour cet exercice. Nous nous sommes concentrés sur le sens du tissage et sur la forme que pourrait donner ce tissu, ainsi que la possibilité de créer une forme autoportante, grâce à un travail de tissage retourné. Les tissages sont variés mais nous avons essayé trois versions : un tissage simple et régulier, avec des mailles croisées de manière orthogonale ; la suivante avec des mailles toujours régulières mais cette fois en les croisant à 45°. Enfin la dernière expérimentation jouait sur la différence de fils dans le maillage, en suivant un tressage régulier de 3 cm à 1 cm vers le centre du tissu. Ces trois expériences nous ont montré une différence de solidité et d'appuis à différents endroits, le tissage à 45° a été le plus solide, et le plus malléable, tout en préservant la qualité principale du papier : sa souplesse.\n\nUn essai infructueux a été réalisé en baignant et imprégnant les tissages de plâtre dans le but de les solidifier, mais l'eau du plâtre a été absorbée par le papier, le rendant trop mou pour conserver une forme.\n\nLa forme de l'objet est issue de la volonté d'effectuer un franchissement entre deux points d'appui distincts, afin de mettre en valeur les propriétés de résistance du papier apportées par le tissage préalable.\n\nLes extrémités apparentes du tissage ont été volontairement laissées telles qu'elles afin d'amplifier et de prolonger le mouvement créé par l'ondulation.", credits: "Atelier R. AZALBERT\nSemaine intensive en quatuor avec PAPINI AUCOUTURIER Tom, PAUL Elena et BARRÉ Edwin\nSemestre 3", images: [
+      { src: "assets/tissage/06-plan.jpg", label: "Plan", shape: "square" },
+      { src: "assets/tissage/07-coupe.jpg", label: "Coupe", shape: "square" },
+      { src: "assets/tissage/08-elevation.jpg", label: "Élévation", shape: "square" },
+      { src: "assets/tissage/01-maquette-ensemble.jpg", label: "Maquette - Bois, papier et plexiglas", shape: "square" },
+      { src: "assets/tissage/02-maquette-detail-01.jpg", label: "", shape: "square" },
+      { src: "assets/tissage/03-maquette-detail-02.jpg", label: "", shape: "square" },
+      { src: "assets/tissage/04-maquette-detail-03.jpg", label: "", shape: "square" }
     ] },
-    { id: "paysage", title: "Paysage habité", type: "Étude de site", description: "Recherche sur l’implantation et le paysage. Projet de démonstration.", images: [
-      { src: "assets/site.svg", label: "Plan de site", shape: "circle" },
-      { src: "assets/ensemble.svg", label: "Axonométrie", shape: "square" },
-      { src: "assets/plan.svg", label: "Plan", shape: "round" }
+    { id: "panorama", title: "Panorama", type: "Projet d’architecture", description: "Ce projet regroupe trois bâtiments implantés au cœur de la ville de Paradou, à proximité du Domaine Cap Rubis. Placés aux trois angles principaux du site, ils dessinent un cadre qui maximise l'utilisation du terrain tout en respectant son environnement. Cette disposition réfléchie libère un espace central, vaste et flexible, parfaitement adapté à une multitude d'activités, notamment celles liées aux chevaux.\n\nCependant, ce projet ne se limite pas à cet espace central : il vise à convoquer un territoire encore plus vaste\n\nLes murs en pisé et les arbalétriers en bois subtilement dirigés vers l'horizon et le centre du site, guident l'œil vers des vues uniques. Les ouvertures de chaque bâtiment fonctionnent comme des cadres naturels : elles transforment chaque vue en une composition qui peut être photographiée. Ces fenêtres offrent aux habitants des moments de contemplation ; l'architecture devient donc un outil de mise en scène, guidant le regard avec la même maîtrise que Marc Adamus guide l'objectif de son appareil photo.\n\nLes matériaux utilisés renforcent cette harmonie avec l'environnement. Le pisé et le bois, qui se rapprochent des teintes naturelles du paysage, inscrivent les bâtiments dans le site sans le dénaturer.\n\nPour fluidifier les déplacements, une entrée supplémentaire a été aménagée. L'accès principal, situé à l'est, est dédié aux propriétaires du mas et à leurs visiteurs, tandis que le second accès, plus intime, est aménagé à l'ouest pour les habitants des maisons. Un parking est intégré à cet accès.\n\nUne allée piétonne en gravier relie les trois bâtiments et les deux accès et fait le tour du site.\n\nRespectueuse du terrain, cette allée s'intègre discrètement dans l'ensemble, bordée de murets en pisé faisant office de bancs et de haies qui délimitent visuellement l'espace. Les visiteurs, comme les habitants, peuvent y trouver des moments de pause pour admirer et immortaliser les vues soigneusement encadrées par l'architecture.\n\nInspiré par l'art photographique de Marc Adamus, reconnu pour ses paysages spectaculaires et ses cadrages précis, Panorama utilise l'architecture pour capturer et sublimer les qualités uniques du site.\n\nCe projet fait de la lumière un acteur central du projet. Les débords de toiture et les ouvertures créent des jeux d'ombres et de lumières qui varient selon les heures de la journée et les saisons, rappelant les contrastes des paysages photographiés par Adamus. Chaque bâtiment devient alors un lieu d'expression visuelle. Chaque perspective, ombre ou reflet devient une scène à capturer, un instant unique à prendre en photo.\n\nPanorama dépasse donc sa fonction d’habitat. Il met en lumière son site et invite à vivre et photographier le paysage comme une œuvre vivante.", credits: "Atelier R. AZALBERT\nSemestre 3", images: [{"src":"assets/panorama/dessin-abstrait.jpg","label":"Schéma d'intentions du projet","shape":"square"},{"src":"assets/panorama/rendu-s3-1.jpg","label":"Plan 200","shape":"square"},{"src":"assets/panorama/rendu-s3-2.jpg","label":"Plan 100","shape":"square"},{"src":"assets/panorama/rendu-s3-3.jpg","label":"Coupe paysagère","shape":"square"},{"src":"assets/panorama/rendu-s3-4.jpg","label":"Coupe transversale","shape":"square"},{"src":"assets/panorama/rendu-s3-5.jpg","label":"Coupe longitudinale","shape":"square"},{"src":"assets/panorama/rendu-s3-6.jpg","label":"Élévation Est","shape":"square"},{"src":"assets/panorama/rendu-s3-7.jpg","label":"Élévation Nord","shape":"square"},{"src":"assets/panorama/rendu-s3-8.jpg","label":"Coupe détail","shape":"square"},{"src":"assets/panorama/photo-04.jpg","label":"Maquette d'une des trois maisons - MDF, carton gris et bois, balsa et carton ondulé","shape":"square"},{"src":"assets/panorama/photo-05.jpg","label":"","shape":"square"},{"src":"assets/panorama/photo-01.jpg","label":"Maquette détail - MDF, balsa, carton bois et gris, liège, rhodoïd et carton ondulé","shape":"square"},{"src":"assets/panorama/photo-02.jpg","label":"","shape":"square"}] },
+    { id: "centre-culturel-des-arts", title: "Centre culturel des arts", type: "Projet d’architecture", credits: "Atelier R. ROUDIL\nSemestre 4", description: "Implanté sur la place du Refuge, au cœur du quartier du Panier à Marseille, le Centre culturel des arts prend place sur un site profondément transformé par le projet. Son plan en U recompose une placette centrale et cherche ainsi à réintégrer la place du Refuge dans la vie du quartier.\n\nAu rez-de-chaussée, un hall d’accueil amorce le parcours du musée. Le niveau accueille également un accès privé aux logements situés à l’étage, un amphithéâtre et des espaces dédiés aux associations du quartier. Au R+1, le musée se poursuit aux côtés des logements et d’une cafétéria.\n\nLe dispositif scénique prolonge les usages de la placette jusque dans le bâtiment : grâce à un mur coulissant, l’amphithéâtre intérieur peut s’ouvrir et former un double amphithéâtre avec la scène extérieure. Le toit, accessible depuis la rue du Refuge située à son niveau, devient une grande place en hauteur, propice à différents usages. En contrebas, la placette se relie à la rue Baussenque.\n\nPour franchir les grandes portées tout en préservant une hauteur sous plafond adaptée, le projet associe une structure métallique à des planchers en béton. Deux puits de lumière apportent un éclairage naturel aux espaces du musée situés au R+1.", images: [
+      { src: "assets/centre-culturel/s4-1.jpg", label: "Plan de situation", shape: "square" },
+      { src: "assets/centre-culturel/s4-2.jpg", label: "Schémas des différentes intentions", shape: "square" },
+      { src: "assets/centre-culturel/s4-3.jpg", label: "Plan de toiture", shape: "square" },
+      { src: "assets/centre-culturel/s4-4.jpg", label: "Plan R+1", shape: "square" },
+      { src: "assets/centre-culturel/s4-5.jpg", label: "Plan RDC", shape: "square" },
+      { src: "assets/centre-culturel/s4-6.jpg", label: "Coupes paysagères", shape: "square" },
+      { src: "assets/centre-culturel/s4-7.jpg", label: "Coupes du projet", shape: "square" },
+      { src: "assets/centre-culturel/s4-8.jpg", label: "Élévations du projet", shape: "square" },
+      { src: "assets/centre-culturel/s4-9.jpg", label: "Coupe détail", shape: "square" },
+      { src: "assets/centre-culturel/s4-10.jpg", label: "Axonométries - Différents usages de la toiture et de la placette", shape: "square" },
+      { src: "assets/centre-culturel/photo-01.jpg", label: "Maquette du projet - carton bois", shape: "square" },
+      { src: "assets/centre-culturel/photo-02.jpg", label: "", shape: "square" },
+      { src: "assets/centre-culturel/photo-03.jpg", label: "", shape: "square" },
+      { src: "assets/centre-culturel/photo-04.jpg", label: "Maquette détail - Carton blanc et gris, liège et balsa", shape: "square" },
+      { src: "assets/centre-culturel/photo-05.jpg", label: "", shape: "square" },
+      { src: "assets/centre-culturel/photo-06.jpg", label: "Maquette du projet", shape: "square" }
     ] },
-    { id: "ensemble", title: "Ensemble", type: "Étude de composition", description: "Composition de volumes et relations entre les espaces. Projet de démonstration.", images: [
-      { src: "assets/ensemble.svg", label: "Axonométrie", shape: "square" },
-      { src: "assets/plan.svg", label: "Plan", shape: "round" },
-      { src: "assets/coupe.svg", label: "Élévation", shape: "circle" }
+    { id: "62-logements", title: "62 logements", type: "Projet d’architecture", description: "Notre projet de 62 logements s’implante rue Bussérade, dans le quartier de la Belle de Mai à Marseille, sur un ensemble de parcelles actuellement vacantes ou occupées par des activités industrielles. Face au manque cruel d’espaces verts dans le secteur, nous avons conçu une opération de requalification urbaine qui dépasse le simple cadre du logement.\n\nLe bâtiment adopte une forme en U, créant une large cour intérieure, tout en s’alignant sur la rue pour assurer une continuité urbaine forte avec l’existant. Un épannelage précis entre R+4 et R+2 permet de respecter l’ensoleillement des immeubles voisins, tandis qu’un travail topographique connecte les différents niveaux du site par des escaliers urbains et une plateforme centrale. Le rez-de-chaussée poreux laisse circuler l’air et la lumière grâce à trois porosités physiques qui régulent les flux et renforcent le lien avec l’espace public.\n\nLe programme intègre une crèche, une boulangerie-café, des espaces verts participatifs ainsi que des espaces à visée sportive. Les logements, répartis sur quatre étages et desservis par six cages, sont majoritairement traversants et dotés de balcons côté cour, offrant flexibilité et qualité d’usage.\n\nLe projet repose sur une structure bois poteau-poutre avec bardage extérieur, et un parking en R-1 éclairé naturellement par un puits de lumière circulaire transformé en assise au cœur de la cour.\n\nPar cette approche globale mêlant insertion urbaine, création d’espaces communs et qualité architecturale, le projet participe activement à la requalification du quartier de la Belle de Mai.", credits: "Atelier J. GUENEAU\nProjet en binôme avec Tom PAPINI-AUCOUTURIER\nSemestre 5", images: [
+      { src: "assets/62-logements/s5-1.jpg", label: "Croquis du projet", shape: "square" },
+      { src: "assets/62-logements/s5-2.jpg", label: "Schémas des différentes intentions", shape: "square" },
+      { src: "assets/62-logements/s5-3.jpg", label: "Plan R-1 - Rapport d’un socle à la rue et à la voirie - parkings et commerces", shape: "square" },
+      { src: "assets/62-logements/s5-4.jpg", label: "Plan RDC - Instaurer une continuité urbaine", shape: "square" },
+      { src: "assets/62-logements/s5-10.jpg", label: "Élévations", shape: "square" },
+      { src: "assets/62-logements/s5-5-crop.jpg", label: "Axonométrie éclatée - Articulation des différents niveaux", shape: "square" },
+      { src: "assets/62-logements/s5-6.jpg", label: "Détail des différentes typologies de logements", shape: "square" },
+      { src: "assets/62-logements/s5-7.jpg", label: "", shape: "square" },
+      { src: "assets/62-logements/s5-8.jpg", label: "Coupe transversale - Détail constructif et sensible - Habiter et vivre différents espaces", shape: "square" },
+      { src: "assets/62-logements/s5-9-crop.jpg", label: "Coupe détail - Questionner la dimension structurelle - Éléments porteurs et enveloppe", shape: "square" },
+      { src: "assets/62-logements/photo-01.jpg", label: "Maquette de site : carton gris utilisé pour l’existant et carton bois utilisé pour le projet", shape: "square" },
+      { src: "assets/62-logements/photo-02.jpg", label: "", shape: "square" },
+      { src: "assets/62-logements/photo-03.jpg", label: "Maquette de projet - carton bois utilisé pour les éléments porteurs et samba utilisé pour l’enveloppe", shape: "square" },
+      { src: "assets/62-logements/photo-04.jpg", label: "", shape: "square" },
+      { src: "assets/62-logements/photo-05.jpg", label: "", shape: "square" }
     ] },
-    { id: "dessins", title: "Dessins", type: "Recherche graphique", description: "Sélection de dessins techniques et de recherches graphiques. Exemple à personnaliser.", images: [
-      { src: "assets/plan.svg", label: "Plan", shape: "round" },
-      { src: "assets/site.svg", label: "Plan de site", shape: "square" },
-      { src: "assets/pavillon.svg", label: "Axonométrie", shape: "circle" }
-    ] }
+    { id: "cite-de-l-aprentissage", title: "Cité de l’apprentissage", type: "Projet d’architecture", description: "Le projet de la Cité de l’apprentissage transforme l’îlot Carsat, au cœur du quartier de la Timone à Marseille, en un lieu ouvert dédié à l’éducation et à la vie collective. Face à un site fragmenté, minéral et peu traversant, le projet propose une nouvelle organisation urbaine favorisant les continuités piétonnes, la végétation et les espaces de rencontre. Deux axes structurants redessinent l’îlot : une rue végétalisée et une rue des enfants qui relient les équipements pédagogiques dans un parcours fluide et accessible. Un square central et des sols perméables participent à la création d’un environnement plus agréable, tout en intégrant les enjeux liés aux risques d’inondation.\n\nTrois nouvelles entités bâties complètent les écoles existantes en réunissant bibliothèque-médiathèque, maternelle, réfectoire, gymnase, crèche et espaces polyvalents. Pensés pour accueillir différents usages au-delà du temps scolaire, ces équipements prolongent l’apprentissage dans l’espace public et renforcent les liens avec le quartier. La bibliothèque-médiathèque s’organise autour de deux niveaux en « gradins » favorisant la lumière et les continuités visuelles, ainsi que d’une galerie extérieure propice aux échanges et à la lecture. Le travail sur les matériaux, les façades et les apports de lumière naturelle affirme une architecture attentive aux usages et au confort.", credits: "Atelier J.L. FUGIER\nProjet en trinôme avec Tom PAPINI-AUCOUTURIER et Romain BUTTEGEG\nSemestre 6", images: [
+      { src: "assets/cite-apprentissage/S6_11.jpg", label: "Schémas des différentes intentions", shape: "square" },
+      { src: "assets/cite-apprentissage/S6_1.jpg", label: "Axonométrie — Intervention globale", shape: "square" },
+      { src: "assets/cite-apprentissage/S6_2.jpg", label: "Plan RDC — Rapport à l’existant", shape: "square" },
+      { src: "assets/cite-apprentissage/S6_10.jpg", label: "Plan R+1 et R+2", shape: "square" },
+      { src: "assets/cite-apprentissage/S6_3.jpg", label: "Coupes", shape: "square" },
+      { src: "assets/cite-apprentissage/S6_4.jpg", label: "Élévations", shape: "square" },
+      { src: "assets/cite-apprentissage/S6_5-crop.jpg", label: "Axonométrie éclatée — Espaces et usages", shape: "square" },
+      { src: "assets/cite-apprentissage/S6_6.jpg", label: "Coupe détail", shape: "square" },
+      { src: "assets/cite-apprentissage/photo-01-ajustee.jpeg", label: "Maquette — plâtre utilisé pour l’existant et carton bois utilisé pour le projet", shape: "square" },
+      { src: "assets/cite-apprentissage/photo-ajout-02-ajustee.jpeg", label: "Photo de maquette", shape: "square" },
+      { src: "assets/cite-apprentissage/photo-02-ajustee.jpeg", label: "Maquette — carton kraft utilisé pour l’existant et carton bois utilisé pour le projet", shape: "square" },
+      { src: "assets/cite-apprentissage/photo-ajout-01-ajustee.jpeg", label: "Photo de maquette", shape: "square" }
+    ] },
+    { id: "rapport-etudes-licence", title: "Rapport d'études de licence", type: "Études", reportTitle: "LA COMPOSITION CIRCULAIRE DANS LA MAISON :", subtitle: "Formes, dispositifs et expériences spatiales", reportUrl: "https://heyzine.com/flip-book/8f3ace4d03.html", carouselImages: [
+      { src: "assets/rapport-etudes-licence/cercle-carrousel.png", label: "Composition circulaire", shape: "square" },
+      { src: "assets/rapport-etudes-licence/cercle-carrousel.png", label: "Composition circulaire", shape: "square" }
+    ], description: `Nos maisons sont rectangulaires. L'angle droit s'est imposé comme une évidence, presque invisible tant il est devenu la norme. Et pourtant, avant même que l'angle droit n'existe, l'être humain construisait en rond.
+
+Ce rapport d'études est parti d'un constat : la figure du cercle est l'une des plus anciennes de l'architecture, riche spatialement et performante structurellement, et pourtant elle reste une curiosité rare dans la production contemporaine.
+
+Cette rareté a soulevé une problématique en trois questions : Comment le cercle articule-t-il l'organisation spatiale et la circulation ? Comment conditionne-t-il la maîtrise de la lumière et des cadrages ? Comment détermine-t-il la mise en œuvre des matières et de la structure ?
+
+Pour y répondre, six maisons individuelles ont été analysées, à travers trois figures du cercle :
+
+Le cercle comme plein. Un volume compact, sans façade principale, qui oblige l'architecte à réinventer entièrement sa façon d'organiser l'espace. Chez Mario Botta, le cylindre de briques de la Maison Rotonde est une affirmation urbaine avant tout. Chez Cazú Zegers, la Casa Do devient un cocon protecteur face à l'océan. Chez KWK Promes, la Standard House fait du cercle un module universel, adaptable à n'importe quelle parcelle.
+
+Le cercle comme vide. C'est l'absence qui organise. Aires Mateus encercle un fragment de forêt dans sa House in Alentejo Coast : la lumière ne vient plus du dehors, elle vient du cœur. SeARCH creuse un patio circulaire dans une pente alpine avec la Villa Vals : enfouie sous la montagne, la maison entière gravite autour de ce vide lumineux.
+
+Le cercle comme périphérie. Avec la Solo House d'Office KGDVS, l'habitant n'est plus à l'intérieur d'une forme, ni autour d'un vide : il vit dans l'anneau lui-même, sur un seuil continu entre la forêt et la maison, sans début, sans fin, sans façade principale.
+
+Ces six projets répondent chacun à leur façon aux trois questions posées. Sur la lumière : sans angle, elle glisse sur la paroi courbe et se répartit de façon homogène, sans zones d'ombre condamnées. Sur la thermique : le cercle est la forme qui enferme le maximum de surface avec le minimum de périmètre, supprimant les ponts thermiques là où ils se forment. Sur la structure : la courbe travaille naturellement en compression, portant les charges avec une efficacité que la ligne droite ne peut pas atteindre. Brique, béton, bois : trois matières, trois cercles, trois façons d'habiter la même géométrie.
+
+Ce travail m'a appris qu'une forme n'est jamais neutre. Derrière une décision géométrique se cachent des conséquences sur tous les aspects du bâtiment : les usages, la lumière, la technique, l'ambiance. Le cercle m'a particulièrement marqué parce qu'il impose une cohérence totale entre l'idée de départ et sa matérialisation. En architecture, une géométrie peut devenir une véritable pensée.
+
+Un grand merci à Géraldine Viellepeau pour son suivi attentif et ses retours constructifs tout au long de ce travail.`, images: [
+      { src: "assets/rapport-etudes-licence/photo-01.png", label: "Couverture du rapport", shape: "square" },
+      { src: "assets/rapport-etudes-licence/photo-04.png", label: "Sommaire du rapport", shape: "square" },
+      { src: "assets/rapport-etudes-licence/photo-03.png", label: "Croquis du rapport", shape: "square" },
+      { src: "assets/rapport-etudes-licence/photo-02.png", label: "Quatrième de couverture", shape: "square" }
+    ] },
+    { id: "photographies", title: "Photographies", type: "Photographie", homeCarouselImages: [
+      {src:"assets/photographies/accueil/01.jpg",label:"Photographie — Barcelone"},
+      {src:"assets/photographies/accueil/02.jpg",label:"Paysage des montagnes corses",focus:"bottom"}
+    ], images: [
+      ...Array.from({length:23},(_,i)=>({src:`assets/photographies/londres/${String(i+2).padStart(2,'0')}.jpg`,label:"Photographie — Londres, Royaume-Uni",city:"Londres, Royaume-Uni"})),
+      ...Array.from({length:21},(_,i)=>({src:`assets/photographies/corse/${String(i+1).padStart(2,'0')}.jpg`,label:"Photographie — Corse, France",city:"Corse, France"})),
+      ...Array.from({length:19},(_,i)=>({src:`assets/photographies/marseille/${String(i+1).padStart(2,'0')}.jpg`,label:"Photographie — Marseille, France",city:"Marseille, France"})),
+      ...Array.from({length:15},(_,i)=>({src:`assets/photographies/barcelone/${String(i+1).padStart(2,'0')}.jpg`,label:"Photographie — Barcelone, Espagne",city:"Barcelone, Espagne"})),
+      ...Array.from({length:10},(_,i)=>({src:`assets/photographies/florence/${String(i+1).padStart(2,'0')}.jpg`,label:"Photographie — Florence, Italie",city:"Florence, Italie"}))
+    ] },
+    { id: "croquis", title: "Croquis", type: "Recherche graphique", homeCarouselImages: [
+      { src: "assets/croquis/15.jpg", label: "Croquis architectural" },
+      { src: "assets/croquis/07.jpg", label: "Dessin architectural" }
+    ], images: Array.from({length:18},(_,i)=>({src:`assets/croquis/${String(i+1).padStart(2,'0')}.jpg`,label:""})) }
   ]
 };
